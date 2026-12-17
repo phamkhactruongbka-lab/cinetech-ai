@@ -1,11 +1,91 @@
 {
-  "updated_at": "2026-12-17T02:55:26.797194+00:00",
+  "updated_at": "2026-12-17T16:59:52.105880+00:00",
   "items": [
     {
-      "title": "Brad Bird và hành trình 30 năm đưa phim hoạt hình trinh thám Ray Gunn lên Netflix - VOH",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd250ckJRbTZYNHhNLW51eUhfbTl3Zlo3aUZMek8zSWl0OTQ1WVBJdXUzWVlpRUNodE9VQUwweUdITDFsbnJhWElic21QUndLeW81X29EN21FRnMxM3FLTWhfcjIzT1M2c1JvVE9GXzBZbC1WRHAyWUlMWC12LU1tS0ZDNXBZcGNBZVNxdThZUEk4N3ozb2NHWDA3dUg0elRkOFg3azFYTDhuTEh2eWVMYkp4eUJiSXBpa3hjQ0JB?oc=5",
+      "title": "Đặt vé xem phim trên MoMo nay có thêm 4 điều khác biệt - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYWllY3Rra00xd3VENldxODYybEVaLW9sVWppVmZYWVlkd2pCUWd4X3F3WTlMNnh4TnQ2Z3RuUTc0UUxPM1NEUzdDSERwajFkVkJwUGRIU0RUeUtNV3Fya3BJdjc5S0drRDZSMzYtUHNleFAxTlUzZWVEdldQdENFdDBCVQ?oc=5",
+      "source": "Vietnam.vn",
+      "published_at": "2026-12-17T13:14:06+00:00",
+      "query": "phim chiếu rạp Việt Nam",
+      "status": "needs_review"
+    },
+    {
+      "title": "Màn ảnh châu Á rộ mốt trọng sinh, hoán đổi thân xác - VOV.VN",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX3FMTndfSllxc2N2c0Z0Ry14MVRWYVhxQU1EMmxQQmZjeTE5OHhsMWxzaVRxZl80M3NMM3l5eHFweFJ4V1pwTkNiRFp4NE1uTEF1Tmg2OTZ0Rnl3SUJPOHhPdU04ZVdnTjNKLUV4RHp1dTJ5RVphbU5TVUJiMTBua1Zqa1cxelpuTkxZMkdIdERHTGdGczluQU5ROE1ZaUl1TDBLLUdkWHRQcEU?oc=5",
+      "source": "VOV.VN",
+      "published_at": "2026-12-17T11:39:50+00:00",
+      "query": "phim mới ra mắt điện ảnh",
+      "status": "needs_review"
+    },
+    {
+      "title": "5 phim Việt \"thở oxy\" - Kenh14.vn",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PZ2lHTU41MGRRcjczQ0EtTE9jbExoNFAxZ01vV0lKdGY3Mm9SaGFRQUEtUy1JQmFaUGZJVEozSmtQMU5jOTU1VEl6Y3JYaDlzbkRqb3VRR0IzY0dqX0JPNzFIM0syZ2VqMmZ6OQ?oc=5",
+      "source": "Kenh14.vn",
+      "published_at": "2026-12-17T11:10:00+00:00",
+      "query": "phim chiếu rạp Việt Nam",
+      "status": "needs_review"
+    },
+    {
+      "title": "Ca khúc quá hợp để làm nhạc phim Trấn Thành: Bi kịch gấp bội, nữ sinh chuyên Anh đúng chuẩn \"sầu nữ\", nhạc cứ ghép phim là viral - CafeF",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZlAzeTg3WVo4OXljekItcWplVHh5OXRLd0VpbGZaUmJ1WC1TdTFfMi0xSHI5UGJ6cllZVXdpTS1CQnI0WV91WUw3OFRhWEhFRGZteW8tWmdkeEdsSjdTa1ZBM21hRHhvSWExQVRUdElkSUpremd2ZXk5bjY3NGRnb05HemhaVmg0dkZlV0ZhRWlTRGdQdUp0V055MmhjYnlBcG1oMTdKV2Z3cllwSXU1b0FxUU5RU0RaV0M2OG5pTm9DdGg3ZUNXUjRJeXJIdEw2OGFEbDkzTS1KcjR0NFdYdnFxZ094U0JoMlhxZko1eDFDeXp3T3c?oc=5",
+      "source": "CafeF",
+      "published_at": "2026-12-17T10:26:00+00:00",
+      "query": "phim mới ra mắt điện ảnh",
+      "status": "needs_review"
+    },
+    {
+      "title": "Tạo 430.000 phim ngắn trong 8 tháng: AI đang định hình lại 'Hollywood của Trung Quốc' - Báo Tin tức và Dân tộc - TTXVN",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUmdUNlBfb0JQTUNpTmlyTDhDUEdlTzBYdFBqS0Q1aFRBMkRiQThZaEFkcEVOOUhibWk4YldQbEVDOHYtMWhaTEluak1zaEFNYWk2eWc0VDVDWTVPeUpvRWxJa0hGQ0F5U250b0U4VmVrSEVHNHBsY1ZVT0JfelQ4c2VaYnJKbUlPUHJpR25wUnpxcjNsVWNBQUhYemNYS200dnpoeGNFd0llNTFnR29jYVBCNzJpbDBsdFJz?oc=5",
+      "source": "Báo Tin tức và Dân tộc - TTXVN",
+      "published_at": "2026-12-17T08:37:35+00:00",
+      "query": "phim mới ra mắt điện ảnh",
+      "status": "needs_review"
+    },
+    {
+      "title": "Phim điện ảnh của Thẩm Đằng lọt top 15 đề cử Oscar 2027 - Tạp chí Saostar",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOF94NTBNVGZvSWh4aTNTYkhWMlR6cUh3NlNWSFVRcWRnOEpDb2VjbUZwbEVWckVoLUlzdVlxMDhrZ3kxT3pFZXJxaHpuSVVvWVF0WE4wblVXdWpSbmlqVUxTaXZMZkt0YmlSRHhNOTcydjREZWZSQi1TaDRMNFlmSFQ4dmhYTU9hNklWdTJNVUJGNXZlS2F2SE1ES2U0Qy1sUlhJRUwxaUdsYnI5VEtseg?oc=5",
+      "source": "Tạp chí Saostar",
+      "published_at": "2026-12-17T07:04:55+00:00",
+      "query": "phim mới ra mắt điện ảnh",
+      "status": "needs_review"
+    },
+    {
+      "title": "\"Dự án phim ngắn CJ\" kết nối những tiếng nói điện ảnh trẻ Việt Nam và Hàn Quốc - Thế giới điện ảnh",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZmpTb2R4aHVmVHBCNjdNMFV5YWZMay1DTGZ0VFhUVkZvRXpUZ3VKd3JDU09iR2FNMjFlY0RMM0ZfUjh3bE13T21HQlFEWmxJY2ZXelZWdVJlS2h5OU5BZ3djM1JILWJGdTdCbk9wcktIaXNydjBzTGxyT0FuelpaN2pQMVhNckNJZ19XYm5rNDdBeXd6RW13SFdtU0REX19IclJVbWpFVXp3WXMtb1NpQWVEQQ?oc=5",
+      "source": "Thế giới điện ảnh",
+      "published_at": "2026-12-17T05:56:44+00:00",
+      "query": "phim mới ra mắt điện ảnh",
+      "status": "needs_review"
+    },
+    {
+      "title": "Zendaya, Selena Gomez “rủ nhau” lồng tiếng loạt tác phẩm hoạt hình đình đám - Esquire Vietnam",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONTNTQ0t5WW56YXJmT3lYZklaNl90UjhVNU91UmZhR2Rhajh6WUVYQ1djX3pKVUNWTXZoejN0U0lFUmRydkVCdDByMG40QnZoOFlROGFVUTFxS1VWTk5ScXRZZUxKa0t4S0w3aDdVdmFzdFJFY0pVM3M5bUVlWjFwQ01KUF8tekpvRVBNX21Rb2JJVTdwMnlOMThIZw?oc=5",
+      "source": "Esquire Vietnam",
+      "published_at": "2026-12-17T04:02:38+00:00",
+      "query": "phim mới ra mắt điện ảnh",
+      "status": "needs_review"
+    },
+    {
+      "title": "Phim anime gốc đầu tay của đạo diễn One Punch Man tung ảnh nhá hàng, ra rạp năm 2027 - VOH",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRU0wYmxJVlQwclZ6TXZGeG53Qkg4ckU1MGUyNnNENzF0UlJHZlNnRS1zMFpacGgtclJ5b2JXWWgydXp3SGs3azRXUVBJRE8xUGNJQXl3MjhRdjdVWDFFNUJLMmZXQjNxcTJjeGxBX1Y1aThSQkFKRTVrQy14dVEtM0xGOFY2MXZWQ3dMaWhSNnphakU?oc=5",
       "source": "VOH",
-      "published_at": "2026-12-17T02:20:23+00:00",
+      "published_at": "2026-12-17T03:54:46+00:00",
+      "query": "phim mới ra mắt điện ảnh",
+      "status": "needs_review"
+    },
+    {
+      "title": "15 phim hoạt hình ngắn vào vòng rút gọn Oscar 99, 'Wildwood' góp mặt ở 4 hạng mục - Báo Tuổi Trẻ",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY1g1Vm0yQXNBVVNuSFRjclIya2NqaVNKZ2VqMThBeE1WQTRHdUxRNVo0N1B0RHRvSVJTcUw1UlJsR0VDMGtNbmMydTMxZ2dBZFhEbWR5VHBQcWlsSXp4Q1U2NnhHQ0Q0RS1nLW1JemxjaEc5Z2t0cVEtUDdET1JtUDlIemlTNnFOZzlVSXh1OFJ4ZWFCSlFKQ3NONXlsWXVZT2N1QTZ6dlNKZTNSRUtqUndCVngwUjRQb2tDRA?oc=5",
+      "source": "Báo Tuổi Trẻ",
+      "published_at": "2026-12-17T03:50:00+00:00",
+      "query": "phim mới ra mắt điện ảnh",
+      "status": "needs_review"
+    },
+    {
+      "title": "Liên hoan phim Quốc tế Hà Nội lần thứ VIII phát vé xem phim miễn phí - VTVgo",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9tdTVkdF9qU3pqU3gta0RCeFgtRDRKRHh2QVJ1SXNCN3ZXNHBHbFJTTEhLazdxblhZMVFfYTYwX2w?oc=5",
+      "source": "VTVgo",
+      "published_at": "2026-12-17T00:00:00+00:00",
       "query": "phim mới ra mắt điện ảnh",
       "status": "needs_review"
     },
@@ -18,50 +98,10 @@
       "status": "needs_review"
     },
     {
-      "title": "Bản điện ảnh 'Vụng Trộm Không Thể Giấu' ra mắt - tin.skydoor.net",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZDNkd3VlaUhBV24zVk1kU2VQaVZXLWt3eTdZXy1kbndJNDh6M3hnQm5tTDdvSjA3Ni1IUlhqSWJ5bzN3UmhiMWJIR19jWXJxNGZBTUxJMVVmTjZqa2pJZXMtazV6a0Vta25jMEoycTEzMDN6VGRqMnZzTlZTcmZNT3hTNllIZTFjNG8tV05IYl81Q19wSU5WVzR4VXdZSVZTSk9WR0JCaFNHUQ?oc=5",
-      "source": "tin.skydoor.net",
-      "published_at": "2026-12-16T21:19:36+00:00",
-      "query": "phim mới ra mắt điện ảnh",
-      "status": "needs_review"
-    },
-    {
       "title": "Khởi động phim điện ảnh “Đất lửa” - Góc điện ảnh #202 - Pháp Luật Plus",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWDgwaElxb1F2NmZxOG1fNDMzVnI5OVgteGVHVnUyNmQ1Z0kyZEZyYmNIY3djMXRyNW1rUms4WklkRktoTnJVbmhmS3pydGlkd1ZLeFdjSTRTeUVCNk5mN1pQNWhEeVpkcVQ0SzZiZmxsY0w3SkZqYV9yM1RkbU1jdkY3NVgzVFE3YlVxWndybkx6Tlk?oc=5",
       "source": "Pháp Luật Plus",
       "published_at": "2026-12-16T14:13:00+00:00",
-      "query": "phim mới ra mắt điện ảnh",
-      "status": "needs_review"
-    },
-    {
-      "title": "Huy động nguồn lực xã hội, kiến tạo hệ sinh thái điện ảnh - vanhoanghethuat.vn",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb2tEdEZFVzJ5ZTNBNUxqSzI3UHFzdWRaV3BvcUFGUWRnR3BEZlYzUG1jUXZUcHA0ZXRGajJkMzFNdmxIZDhVTDFJeXRRdkRXTGRwaUsxcUZuZXMxNGk0VTA2RVk1dzlyOFVsR0RiRVEyZEhxUVhQSllja0c4dmxSTjZuWHUyTjhueFlLNEJhbV82MWdZVmg2YW5neDg0dw?oc=5",
-      "source": "vanhoanghethuat.vn",
-      "published_at": "2026-12-16T11:52:00+00:00",
-      "query": "phim mới ra mắt điện ảnh",
-      "status": "needs_review"
-    },
-    {
-      "title": "Bốn phim điện ảnh chuyển thể từ truyện tranh Mỹ năm 2027: Hoạt hình chia đôi sân chơi với người đóng - Tuổi Trẻ Cười",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYmRWTTNUZW85Y3NoZ0FoaHRYSmtCdV9ldlk3amI2YlBkckZIVFl2ZlpGV1czalBhLTRUOXk5SWZKTEpqTDJEeGhhYzBZY0tuTEZZT0ZRcHdFTW4wWm83Tk9hRWRxdEh2STlxcnZaN093aHVjeFF3QWpwOEN2MmluNWN0ZXo3cEFYLTZSVy1zYzlTc0FaSnpkQmxKY3Z2V2wtdHNlX2dFWVFDMWNtcDNCYzV4QUsxRWlUU3lsNXdGU1Nkd19hZFpYd1lxdWhSWDNTREI0RjJ5eEprczRSQWRr?oc=5",
-      "source": "Tuổi Trẻ Cười",
-      "published_at": "2026-12-16T10:41:00+00:00",
-      "query": "phim mới ra mắt điện ảnh",
-      "status": "needs_review"
-    },
-    {
-      "title": "Tiếc cho Hiếu Hiền - CafeF",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84TF85dExWSmhXX3J2cVNPaHNNdmdySlA2QkxnM0VxdV9xbzJqakdPMUl3VnhTLWdBWm9mOE85M2Rfc3BxRExmR1hxQ1ZxQ1FyVmp1NUEwTUhjWlp0S1cxME4ydl9ybEV5cGc?oc=5",
-      "source": "CafeF",
-      "published_at": "2026-12-16T08:25:00+00:00",
-      "query": "phim mới ra mắt điện ảnh",
-      "status": "needs_review"
-    },
-    {
-      "title": "“Hộ linh tráng sĩ” trượt danh sách rút gọn Oscar 2027 - Báo Gia Lai",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONkI0ajBQUFV6WnFod0xxNUtGMTlMUEpDNE1oMmU3QnU5bTV6TWRaS0VON3N0YTBsWjM5Z1Q1XzUyRTBsbUJ2NGxJWjRVb3hjT1J5ZmlWMXp3UHpKT1luX2VhS0lDY0VreHY4NklOMDFhRFVQaDJlX1BCdk1kWncxcHNUZ3ZrQUxrU29YZXVLWTJRT3QzeGpn?oc=5",
-      "source": "Báo Gia Lai",
-      "published_at": "2026-12-16T08:08:32+00:00",
       "query": "phim mới ra mắt điện ảnh",
       "status": "needs_review"
     },
@@ -74,10 +114,10 @@
       "status": "needs_review"
     },
     {
-      "title": "Avengers: Doomsday - khán giả chưa hề bội thực siêu anh hùng, họ chỉ ngán phim làm cho có! - GenK.vn",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQkdrZl93WHVxTGNzWGJockhNSVUtZ014a1QxcEpjbGt2Z0h2S1BZVzI4ekpjV2FqMVk0dzNLeG8wbVprSUlXU19ZTE9sR1FqUkp1TkhYSUJfMTFXN3NxUm52OEMwWnBXd010SWJxMmRrbEVEUHd5ZHJGTTdpcXVPWTBaOUdyVWJwc3ByTFNSNDBFTDhCMXJJNzBEdWdhbEVubzVreGc3LWVYVlg2VXdtUzlSMkdGal9ONFEzYXJITmRnZw?oc=5",
-      "source": "GenK.vn",
-      "published_at": "2026-12-16T04:16:00+00:00",
+      "title": "Điện ảnh Việt và những dấu ấn trong năm 2026: Cái tên nào Top 1 doanh thu? - Hoa học trò",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbGJCVTBHWDdkcXkyS1VaNlBZMnJBMUpmbVFOUUtUTjU1RzhYeTRsRlFheV9rRmw0NU9LVy1NWDlzZ1hScHVBalhkUEEwWDNmeEdxR1BWeC0xUW5acUprRWVmSS1zT2FBcnFNazFLNS1KSHB0dnJ1N0VJd0U5akN5TDZwSjBsTkY0eDVxNlVjVjktMENLT2dWaHFnQjVaYVNUNnJwMGNMdGY1VWJ4VmhtT015WVhpUUNMSExr?oc=5",
+      "source": "Hoa học trò",
+      "published_at": "2026-12-16T05:30:47+00:00",
       "query": "phim mới ra mắt điện ảnh",
       "status": "needs_review"
     },
@@ -98,27 +138,11 @@
       "status": "needs_review"
     },
     {
-      "title": "Từ Thành phố điện ảnh UNESCO đến hệ sinh thái Công nghiệp sáng tạo - Báo Thanh Hóa",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbWZqeU5XbW5mbkhlQUZKNnFza0E2WWFUNkwxMDVmQnZrVF9KNkxaS3BqelJzVnowSGNrdzhVTjdIV0d0M0Fpa2ZFSDVGLVVjenBOelRpX0JqX3pJX1J2MlJYSXpfaTZwTkZQOGJmZ0g2RXhtZVpxSnl4ZFk0LXZURWNyblNUNWlYOVZVWFZmMTB0bXFFVjktcFVvWjEwSXdGaDg5bVFocw?oc=5",
-      "source": "Báo Thanh Hóa",
-      "published_at": "2026-12-16T02:23:00+00:00",
-      "query": "phim mới ra mắt điện ảnh",
-      "status": "needs_review"
-    },
-    {
       "title": "Dàn sao đứt chuỗi trăm tỷ trong 2026: Steven Nguyễn chật vật với phim 800 triệu, Lê Hạ Anh thua sát nút - Eva.vn",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZEpyQi0zRm44WG8zcF9ZVkJzT01vZVExcGxfUkx4a01IQ0ZPY0FITXRGYXE5Q0J6Y3VzZHBiNVNuQ00xWk0xYVItWGsyVDZaRVE3RXBtX0s3R2hVMHVSX1FUMGlPNTlsUndOLU90S2VxeG1raG5haVlibHBKSTdKS2dIU3lOT2JnMFpkeWZ4RGZGTC1FLWNnbjVMTndJX08zek81ZmJzSl9xbi1xT3R2dzFtdTRlMU5PTVJqTVFHMDFPR0FnX0RwTjh3Y2haTE1OQy11bDFCdXhLdHU0VURkalZxVnN3SlhheUtF?oc=5",
       "source": "Eva.vn",
       "published_at": "2026-12-15T17:00:00+00:00",
       "query": "phim chiếu rạp Việt Nam",
-      "status": "needs_review"
-    },
-    {
-      "title": "Điện ảnh Việt một năm nhìn lại: Sự lên ngôi của phim bản địa - ELLE",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHBzMDJCcXpfaFozblFRc1Foc2trYXF5d0Z5MGlJbVc0NmR3M0VZYi1ZeHhIaUdseldma05wa3RNdlpKQ2tVYy1WcUVaVmR1OW5jNFhYVnA5djUtNHExZ3lXaUg3emVCdmpHQjNVWGRuaUN3X0k2Wm0yLTY5UkJPRE9vZTh2c3NCdDdURzhuajdFWU5TcDJsaHI3TjNOdw?oc=5",
-      "source": "ELLE",
-      "published_at": "2026-12-15T02:00:58+00:00",
-      "query": "phim mới ra mắt điện ảnh",
       "status": "needs_review"
     },
     {
@@ -154,14 +178,6 @@
       "status": "needs_review"
     },
     {
-      "title": "'Trại buôn người' và loạt phim Việt ăn khách nhất năm 2026 - Tin tức 24h",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaUFUeWp4M0ZZRklTWXUyTThqWXZjMUhMZ3BweDZBR3J2NUdCTFQxSWxELUNCRmR0RmZaYXVaRzlqdnc1Sk1hZF9EazNZSlFHUXBTQ2tGeGVrZEhOVnVfdzIzV3hLQ0xkX3R5MlE4WDhGaFI2dlhYTk5MZjBDb3cyejdfWTg5X1NUcVp1T0FMQ0N5TG9Zek15Z2JNWV9wUWVoVzUzQ0FlYU9vZw?oc=5",
-      "source": "Tin tức 24h",
-      "published_at": "2026-12-13T00:20:00+00:00",
-      "query": "phim chiếu rạp Việt Nam",
-      "status": "needs_review"
-    },
-    {
       "title": "Lợi nhuận của chuỗi rạp chiếu phim lớn nhất giảm gần một nửa - VnExpress",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOalM4NDlhcUFneDI0T0VQbW5lWUg2WFNyNk56bXlRQTdOcXpFS0JMM09HN0lBWXYzbFNQVHNpWUM3bEhsZmdrVHc0elR1bXB6QzBiUmgwa1lRbnVYQWQ5bXRIek5mQkNDSk5CeWw0VEJ5blA0emgwbjlHazhlV1dOSlpFLW1Vd0xubkt4dGJsZkxWVF8zazRWcTBwdw?oc=5",
       "source": "VnExpress",
@@ -186,14 +202,6 @@
       "status": "needs_review"
     },
     {
-      "title": "Có gì mới trong phim chiếu rạp \"Về nhà\" của Running Man Vietnam 2026? - Harper's Bazaar Việt Nam",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTTdLbnlBQ2UxTlNWTUhJaWdjTGxrWXd2S01XVE9HMDFZcWYxWVQ1cTc1OURGZ1p5WEl2TDJDVFdKWDhXd0oxaHg4N1dEbVNmeDY1dktwUlVsdVQ4UVN1WG1GVlMycXFNRU9kWDBJcWZlZTdXSy1zV3BkUEhabTlYVUwwTmpTdERVZno3RWJ3aUNSTmF0dG9r?oc=5",
-      "source": "Harper's Bazaar Việt Nam",
-      "published_at": "2026-11-23T08:00:00+00:00",
-      "query": "phim chiếu rạp Việt Nam",
-      "status": "needs_review"
-    },
-    {
       "title": "Chiếu phim miễn phí chào mừng “Ngày Văn hóa Việt Nam” năm 2026 - Báo Thanh Hóa",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWjB0MDR6RDRqWU5vTm5CUFhBMDI2bl9HS0pVdUdDOXZlNVhNQmNFS0w2dG5QaXg5RHVvWTVYZFZIVjRSdG0zV2FZeWpPcC1QWFVYTFI4UUFVeDRfeG9sS3AwUC02WFN5aEtVRVJzRFBNWXRwRG1QalZjemRpb1pUWjZfWGZ5MzJUb2Q4S05KZ05KRnkzWXM2QUNn?oc=5",
       "source": "Báo Thanh Hóa",
@@ -210,9 +218,9 @@
       "status": "needs_review"
     },
     {
-      "title": "33 cụm rạp chiếu phim miễn phí nhân Ngày Văn hóa Việt Nam - Báo VietNamNet",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZEpoanZ2T2VGUGN1eXhybF9jM0IwUmtFMmlyUVA2cTBTWWg2M3lERS1Ha01GV1Jhd0VCS2hZSkg0ck1ja1hSVWVzWjNJY0tZbkM0V1F3NEVCMmlyTG54WW15Y1h0NHlMcmxHQ00tdDdudFY5bG84TjRHS2RuRUpqLVUwbkZtMGctOVJkanE2VzF5YWJHSlFr?oc=5",
-      "source": "Báo VietNamNet",
+      "title": "11 bộ phim Việt Nam sắp được trình chiếu tại cụm rạp Hải Phòng - Báo Văn Hóa",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdmhrZTNtVFk4TU40SmtoNjJqTjRwdVlpV2c3bm1JUHpsSUQzR3AwVHJ4ak05UFJRVnVkbG1RdUdnLXBOTnFWZUVqMmdvT0tVRGNuYTZqX3FjM05OT3lKN1ZUd21zbnEzcmtBeEdOZUY3RmxhWkowcnBSd1pZeUlqczRHRE1SUjRrOWhkalFRdVBRZw?oc=5",
+      "source": "Báo Văn Hóa",
       "published_at": "2026-11-16T08:00:00+00:00",
       "query": "phim chiếu rạp Việt Nam",
       "status": "needs_review"
