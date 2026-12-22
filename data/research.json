@@ -1,67 +1,83 @@
 {
-  "updated_at": "2026-12-22T03:37:03.590912+00:00",
+  "updated_at": "2026-12-22T17:46:10.168218+00:00",
   "items": [
+    {
+      "title": "Tất tần tật những điều fan cần biết về One Piece: God Valley - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRjN5TVVOYWM4U3o2RktFeUFPTlplZldaZ01YRTBpMHI3U1M0MmRhZ010bzV2Uk0ydFFrVzQxb1JzdEp0dm9DVzRHMV9SalZPaUN6RHRiUWZERml3Q3ZCOHNfMXczZ3RkNGFNUlNuYmJ3UzQ4QkpjTXZCRUJucUlKRmI4WVlkeWNscmc?oc=5",
+      "source": "Vietnam.vn",
+      "published_at": "2026-12-22T12:22:34+00:00",
+      "query": "phim mới ra mắt điện ảnh",
+      "status": "needs_review"
+    },
+    {
+      "title": "Avengers: Doomsday \"quay xe\", chiếu after-credit ở mọi định dạng rạp - VOH",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU0JtTW5HN2V2MGZ6LWZMUG0zMVNaVXZfVnFfUFBiUWdHcmxURGlyMHFfYVJTNDZTNEFqWl9PUzBZVkF6LXlwS0tkWDhfUGtUbUpBa3c3YmttMERGSFZQMUJmUnJUb1ZLV0NjLUZ6elFtNE9Sc19rckFBeXlaWlJmSS1uRnUwa1Q4RDFTbFQxZzdJc2tSYy1YT3FFNkhiU1dVLTFnNGprSQ?oc=5",
+      "source": "VOH",
+      "published_at": "2026-12-22T10:19:14+00:00",
+      "query": "phim mới ra mắt điện ảnh",
+      "status": "needs_review"
+    },
+    {
+      "title": "Top 3 phim chiếu rạp đáng chú ý dịp Giáng sinh 2026 - Thế giới điện ảnh",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVjhjN1JzT2oyV2NaSmdQQUxfcXlHQzhhaV9KeEhmZVNkelpHYmhzbE9JcW5IZmNmTzBjdVJtbk5QWDY2dUJ3RDBtNWlqcjRLUkNsWHg1RFpEVW5MN085Y2hNcEdwWWE4N2JKUDRXUlhkdXNNNVczSWFpT3JWZmNoRWJuMENTTnNYUThjYU05VTBDZw?oc=5",
+      "source": "Thế giới điện ảnh",
+      "published_at": "2026-12-22T09:01:41+00:00",
+      "query": "phim chiếu rạp Việt Nam",
+      "status": "needs_review"
+    },
+    {
+      "title": "Microsoft công bố phim điện ảnh Halo và series truyền hình Warcraft - Công Nghệ Việt",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVnJLSndRODNwTktxWjdJR0MxbXlSSk1EV0owVTNlRDFEaWo3eEE2emJZSHlhalRYR0oxMmtqdHA4ckN6dEpmczkwWVFINkV6VkVLT01DZ3VRakxPSGZ0VlFKeTI1QS1JR01mTmVSc1FCOENxM3ZyTjdtYlZOZkkxR2x1Y2FfUWhmZWlsZklOOUlKYmEyc3lfZQ?oc=5",
+      "source": "Công Nghệ Việt",
+      "published_at": "2026-12-22T09:00:00+00:00",
+      "query": "phim mới ra mắt điện ảnh",
+      "status": "needs_review"
+    },
+    {
+      "title": "Phim Việt năm 2026 cần thêm 200 tỷ đồng để lập kỷ lục doanh thu mới - Vietnam+ (VietnamPlus)",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNajAzLWJrR3gya1o0VjdzMHEtVWdPWTVGbURZTDBBdnZHX1pLQmRmUHIxV2lNajNFbm9DTjBCdUg3RW5SRHRjUGVEYjc2Qk96aVpOUnB6eGQwX1NGLUlaYTh1X1Vpdm1sRkdtUjl1RGM2X2V3M1ZWdjlubVFObTBsdWxERXlmanFVY1VXNXZZX3djMHJWaTlldnJ3X01YZWRWNnZPcnc2ajIzSkpEWXA0?oc=5",
+      "source": "Vietnam+ (VietnamPlus)",
+      "published_at": "2026-12-22T07:48:46+00:00",
+      "query": "phim chiếu rạp Việt Nam",
+      "status": "needs_review"
+    },
+    {
+      "title": "[INFOGRAPHIC] 4 phim chiếu rạp dịp Giáng sinh 2026 - Báo Tri thức và Cuộc sống",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQm5IQ25ZMlEwd3FDS1MycndHMl9pbGR3eFVqMld6VmdJV2NRNU5lc2Y5NDIzbGRKdFdfc3Nkb2VYMXozejZEeVJWUG1KUkhnbTQ4M1NaTlJ1UDU5NXlkdDZodWw2NVpmak1qV3hZa2lVa3Y5VS0yZjdhMDFCaHZOcWpUOXVRZDdFOGd3OVJTZEhvRXM?oc=5",
+      "source": "Báo Tri thức và Cuộc sống",
+      "published_at": "2026-12-22T05:10:00+00:00",
+      "query": "phim chiếu rạp Việt Nam",
+      "status": "needs_review"
+    },
+    {
+      "title": "Quách Ngọc Ngoan tuyên bố tìm chồng mới cho Lan Phương, còn hứa chi toàn bộ tiền nếu phim đạt 200 tỷ - Eva.vn",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSnczVDc3clRBYll3TkVyajF3VFJTZWdCYmxJODl5SkpFOTNCclE0RU16TjlkZlRsTDAzNDFoNkI2WHZMbHU0RUxzYnRfNTE4Q3JNRy05QWdOeEQ5NHBDM1lkak52bkZicFlXV19MRml2aDA1VndwYWFWSHI2M3ZLNHlBQmxQdG1SNDJCc3UtMV92OVd0Yk51OHRwNElSY19STmJaNjJhcWMyYy1Rd2VXRmFlSkZDYk15TS1va1RLc0NaekNZRlFhdG01NkZydUVXMEg5LXR3?oc=5",
+      "source": "Eva.vn",
+      "published_at": "2026-12-22T05:05:00+00:00",
+      "query": "phim mới ra mắt điện ảnh",
+      "status": "needs_review"
+    },
     {
       "title": "Phim Việt đua nhau ra rạp năm 2026, nhưng không phải tác phẩm nào cũng thắng lớn - Thế giới điện ảnh",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa2w1ZGNPNU51TlUxSTVfdkdFYVJFVGY1TkdtXzJnWmtxRGw3dnVGSC1XYnNUZDVoZDFNX2FVMHM5eFZEMkhVSTdwbFN3MDZ5R2xQM1JwNEVnZzRQSEg1Y3FGV3VTS3A0TVhGTzdaTHFyTks2alBDSl9pSGh0ZjhhUGlBbFRpSFVUeE5tNmZKWFl6VGE1UlE1TnNHNGdmR2dCMWRGVlNpNnZSSGN3cjJOWVJpd0c1UkU?oc=5",
       "source": "Thế giới điện ảnh",
       "published_at": "2026-12-22T02:22:51+00:00",
-      "query": "phim mới ra mắt điện ảnh",
-      "status": "needs_review"
-    },
-    {
-      "title": "Từng làm nhân viên soát vé, nay là nam chính phim gần 500 tỷ, mỹ nam màn ảnh Việt đón tin vui ở tuổi 35 - Phụ nữ & Pháp luật",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTzVBVG50enJiS1BoYTBfRjlGR0Zvby1pNzNHSWFzel9sMmlrSkFDNWJRRkhxbXNBc1FxdE50ZGxhSGRYR1Jib2dwbENsVWUyX3J1Xy1rOVVucm9BS2x2YTJZa0tBRXo0Y2dEVnRKME1XeE5xYnU1TXlqS3lJRTRwbktsYlZNOVhyN0RQTXE5bEl0Z1p1SFZQaVl1Mmg1VmxGSTliQVRfUzhJY0o2aXh2bjg1U1ZyT3B6aEUtMEVNdmktU3d4dmFfdjRaWWxob3lmNFpSNUVXeWJUdTlQT2FDZ0hxNHV4dw?oc=5",
-      "source": "Phụ nữ & Pháp luật",
-      "published_at": "2026-12-22T02:15:15+00:00",
-      "query": "phim mới ra mắt điện ảnh",
-      "status": "needs_review"
-    },
-    {
-      "title": "Dự án phim ngắn CJ 2026 đưa điện ảnh trẻ Việt Nam vươn tầm quốc tế - Znews",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbmd0MHdzZl9GdXhzNklGOWhkSXdjc3FvLWRyQUczTU5Bd014YklKak53RVZMc2NGdTBGX0hXRFAyeTR6Y3AyWkpTQWxzUHJCZUlUOGNWMndGc2RKcDhaZXROM1V4dmZfWXk4Q3dCSzlpRi1mM2RNellOV1R6R3RkVFd0Nk9keUk5Yk85NUNsUWFIRk9WZ21MUmJpWWFoQlVHb1E?oc=5",
-      "source": "Znews",
-      "published_at": "2026-12-22T02:00:23+00:00",
-      "query": "phim mới ra mắt điện ảnh",
-      "status": "needs_review"
-    },
-    {
-      "title": "[GALLERY] Hoa hậu Kỳ Duyên và hành trình chinh phục điện ảnh qua vai Thị Mầu - Báo Tri thức và Cuộc sống",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNG90MW9jdWJFNUJRSHlNQzM3eFQxNlVfRFBDTjdmYmZzMU81YVlTaUlLem11MGtIQXdad0RwYnUzZUo2UlJJUzR1ellub21tRGJCNGtVVTlGcl9kVjFJc0dsQXg5Y0t4UFdCYXVqNm1uLVdaRk0tOHlIMGNKNURVUmlWRlZPSnlkN18xaEgydHF3R21sLVh5TGNzM3d3ZzA2eEZwMjNRWXVJNUsyd1VXSzgzV1FXdw?oc=5",
-      "source": "Báo Tri thức và Cuộc sống",
-      "published_at": "2026-12-22T00:20:00+00:00",
-      "query": "phim mới ra mắt điện ảnh",
-      "status": "needs_review"
-    },
-    {
-      "title": "Tuổi 43 của \"Thần Sấm\" - Kenh14.vn",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zb1I3VTRxRERUZU9CcHNvU291cU5sdEV5a1VWdC1SSnFIb0hLUWFTeDlfUWhBS3BfNVIwbGVBeE1KWVlWa3BiOHRfYTdHelBJd1NXTUI1MUVXc0pPT25oeUFtZUZmV2ljdzByS0h3?oc=5",
-      "source": "Kenh14.vn",
-      "published_at": "2026-12-22T00:00:00+00:00",
-      "query": "phim mới ra mắt điện ảnh",
-      "status": "needs_review"
-    },
-    {
-      "title": "Lịch truyền hình, lịch phim chiếu rạp ngày 22/12: ‘Avengers - Ngày tận thế’ độc chiếm phòng vé - Tạp chí Bóng đá",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOFRXdWxObC1mUUxteE9KcW02dEtXbUE1R2x3eGRpcndNQzJ5U0ZnRlRqM1pMcC1uZDhpTy1waEliWkFPbmtNYW0zMGZNa3FjbkRLQ1RHblBXeTR4dERsZDMzbjlQSmN6Z2RnQ3N4NjRDSGdKR2tUUzNXdkJEMjJIWDNRRlZiYTBTY1NYVHJDa3BvaHdrOWM0Rm1fc1JjQjNiQ0E2Y2E4LXdwak1nMHE2eWhEZHktYW4teGtsZ3U5amxhNTR4cG1PVlZrVlNkV3dUV082YXUwS0VucW9s?oc=5",
-      "source": "Tạp chí Bóng đá",
-      "published_at": "2026-12-21T22:41:24+00:00",
       "query": "phim chiếu rạp Việt Nam",
       "status": "needs_review"
     },
     {
-      "title": "Mừng khi nghệ sĩ Việt Hương đã có kết quả đầy khả quan - Tạp chí Saostar",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ0hzYzRZSi1VQ0JYMjZQRXdSX2l1Tk1DWUtyOENaREE5cmlUNWRYOXFvUEtta2NkU1BhaVhMWUVlTDVtdllGQmJEZWtoUGVHWVdORXRTRW1MS1lTUDZEdE5QWmtlMmVQV3NKby1XQ0ZTSDhQeDhZamx1ZVQ3bHNJWXZwZ1JRaGx0SUplMzUtSUJxcmlFMHdYeW5rQ1JsTTUwUFF6LXczOHRaWFpmelZJ?oc=5",
-      "source": "Tạp chí Saostar",
-      "published_at": "2026-12-21T17:51:13+00:00",
-      "query": "phim mới ra mắt điện ảnh",
+      "title": "Lịch truyền hình, lịch phim chiếu rạp ngày 22/12: \"Avengers - Ngày tận thế\" độc chiếm phòng vé - Docnhanh.vn",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNzlPeHdlMXpUdmhfR1NPUzdUOEwxWHpKdTVRWE5zX0RRdEF2b2NuNy0tVXBqdG4xNUtocVVBWWo4QjJCN3UtMlFWZXU5b21ielJOZFVoS0ttMktFYnMxb2tvQV9WWTJRNjVIanN2eGE4T2F5UkNIenpmSlVZN0l2b3J0eDBWMTJVLVlQNFJlbjBpS1VJYTFPZV91amx0TFVVQUpLbVFEZzU4aC1qcFMtaWgzWnVLV3Y2ZklHY3RucnVIaGFDT1llR2Jn?oc=5",
+      "source": "Docnhanh.vn",
+      "published_at": "2026-12-22T02:08:00+00:00",
+      "query": "phim chiếu rạp Việt Nam",
       "status": "needs_review"
     },
     {
-      "title": "Phim Việt năm 2026: Người thắng lớn, kẻ chật vật, ê chề - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPd0FDclNUOUo1UDdQTWlMN1dzeHdsVFIzM3V1MGl1SUlTbFBvRmx6SkZxNDRfUXBkT2NnRkVRWlI5aXBDVl9RdThaUVo4Yk1GdDZCaGxUVExLc2Zfak5FYzhYLU9jTVBjbjlEOGl0RVRjMTFRZHNnc2Vsa2JKb2VCaQ?oc=5",
-      "source": "Vietnam.vn",
-      "published_at": "2026-12-21T14:03:48+00:00",
+      "title": "3 phim mới ra rạp trong tuần này - VTVgo",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9YSmZORVd2eFlWMXc4RGhVeEdVWlM2VE9nMDhKaVNrREJUTXJkQ2owQnhuQktJQUNSRnBhNjkxMTE?oc=5",
+      "source": "VTVgo",
+      "published_at": "2026-12-22T00:00:00+00:00",
       "query": "phim mới ra mắt điện ảnh",
       "status": "needs_review"
     },
@@ -74,58 +90,10 @@
       "status": "needs_review"
     },
     {
-      "title": "Phim Hoàng Hậu Cuối Cùng hé lộ không gian, đời sống riêng tư trong Hoàng cung qua triển lãm - Harper's Bazaar Vietnam",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0zalNjNjF5dUpfM1lTcWdXbk9zZzVBNzZqaHlHYVZSdjJrX1Vla1hHSElWT3dfWC1qOHN4WWkxbEtiX2l3MWVDM3h5VFoxQk5DTVhpMzd1U0hfdDZMMzl2VjBtRGpPNGFleFlsenhoTzkwTllOUHFySw?oc=5",
-      "source": "Harper's Bazaar Vietnam",
-      "published_at": "2026-12-21T12:44:51+00:00",
-      "query": "phim mới ra mắt điện ảnh",
-      "status": "needs_review"
-    },
-    {
-      "title": "10 tác phẩm điện ảnh nổi bật của Denis Villeneuve - Esquire Vietnam",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1vejl6ajdEU3BJQ182WG93U1JkN3RJMUlCT2ZnaGlHYmVWZU1DRkw3VjRBMUhJS1V6d2hrbWZvV3NsM1RyUWpvUjk2bXdDX3lIRnctLVFTRndIRWRpLTYtTWZCY0QySDVDaHQzUjRzQmFyWGhjU2FqLQ?oc=5",
-      "source": "Esquire Vietnam",
-      "published_at": "2026-12-21T11:33:13+00:00",
-      "query": "phim mới ra mắt điện ảnh",
-      "status": "needs_review"
-    },
-    {
-      "title": "Vì sao Gen Z trở lại rạp chiếu phim? - Thanh Niên",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSE1xS3pxWXpoczNNanZ1VG9TRmZvZjMzZU5OZVl1VEh3WG1WUFZWaUNDa0pIRGRkVko3RF9WT2xtZmJSRkhKYW01MW00RjRVRHNxNkJNS0hKOExSeDR1UVNJQ05oWXcxM0wtSlN6ZU5tVGswTW9hRjBlSEtJTmxJeGY1ZGs2Zw?oc=5",
-      "source": "Thanh Niên",
-      "published_at": "2026-12-21T11:23:00+00:00",
-      "query": "phim mới ra mắt điện ảnh",
-      "status": "needs_review"
-    },
-    {
-      "title": "Phòng vé điên đảo - Kenh14.vn",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kNVVyRXNVVnpHeHpnV05uSUhSdmpwSFR1MHEwUXh3QmFycUVwb3RBVFo2Ty1KT21ha0hZSnhIZkdSRGpEQm5wRGJpUDhlTlpxZzZnd1FtX2hqcFNFZnRXQVpHRlNBYUlyMGc?oc=5",
-      "source": "Kenh14.vn",
-      "published_at": "2026-12-21T11:10:00+00:00",
-      "query": "phim chiếu rạp Việt Nam",
-      "status": "needs_review"
-    },
-    {
-      "title": "Thử thách Phim hành động Kling 4.5 Preview: Giải thưởng & Thể lệ - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85dlRxM1FaZEtoZFB4MzhrX0lHU3BZLWN2OTljVmFYU3lKN2kwTFVhRUFfdDJrOUpqMTdWLURFWXJJeV9XZDRSNlFGOUlrZzN0alV2VHFNd24zN3JfLXVldGxVVFRWbUEyeTFNbmswNDUyczFLU1c3cE14Zm5OQQ?oc=5",
-      "source": "OrcaRouter",
-      "published_at": "2026-12-21T09:58:01+00:00",
-      "query": "phim mới ra mắt điện ảnh",
-      "status": "needs_review"
-    },
-    {
-      "title": "'Dan Da Dan' công bố mùa 3 và phim điện ảnh độc lập - Tuổi Trẻ Cười",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM0JaaWNtRzZLcUdfSGVueDRId2hoSzBteVFudzkwdko4MDUzWjF4ZHVZMVdPd3FMbHhyUzdWYUN3Q3VhTlpLV1NKNWZBTFBnVnNJLWJsaC1iRmJlQ3BPbmVIZ1lLN2M1c1l3NVFuN05nb0pPakxmMmZPNGN4Z3ZhbDl4aUhzRTBMSk1fUVZpT0ZCUHpCRWlKR0tXMjk?oc=5",
-      "source": "Tuổi Trẻ Cười",
-      "published_at": "2026-12-21T05:06:00+00:00",
-      "query": "phim mới ra mắt điện ảnh",
-      "status": "needs_review"
-    },
-    {
-      "title": "Điện ảnh Việt sau 40 năm Đổi mới: Từ bước chuyển mình đến cột mốc doanh thu hơn 700 tỷ đồng - HTV",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOUdxWGVTaWEtTVExRzJSVkJmbEZGajVYQ1FsSEZ4ZzBoM1MzdXJBYUs4aDlXRnFUS0cwZlVEYlJ3OGhmOUxnTjBMQ0oxcVEwajRoYlJ2UXdQZHNvOUE4QWpnTE5PZTBJRFRiOXFPMEFkUUVMdXgtTVNKanEwN0tGTFRiQkl5SVExTko4ckxkbFRibWlsYnphZG5tRk03WmhnYTNQbFVMb3drdFlyRDd5Wml4TEF2OWtuVjdkZHU5aUhXNFFxTExF?oc=5",
-      "source": "HTV",
-      "published_at": "2026-12-21T04:00:00+00:00",
+      "title": "Tóc Tiên tái xuất lồng tiếng phim điện ảnh sau 10 năm, đối mặt thử thách mới - Sinh viên Việt Nam",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX3pkX0htalo2czcxQXNTRndHSC1lSS1aMHE1OUhmM3JOOHhCNDFkMHBmdFRmc0oxQ3RZZGFENk9WQUZHWFMtY3l3S3lybFI2V1V3VFZZUTVQV29tX3BWXzlqd3NrdGFpc2tnVEJzTUpia0pmR1ZXNl84SzBuSlExZUtXbXhnS0g5U1gtNkxnUTlwb3k5aFFXNVVBRDRtRkZYTUE5MnVkeEE0RTB6bzBWcXFXMXRsaFZC?oc=5",
+      "source": "Sinh viên Việt Nam",
+      "published_at": "2026-12-21T08:40:37+00:00",
       "query": "phim mới ra mắt điện ảnh",
       "status": "needs_review"
     },
@@ -138,10 +106,10 @@
       "status": "needs_review"
     },
     {
-      "title": "Ấn Độ hợp tác Amazon quảng bá du lịch qua điện ảnh - Báo Văn Hóa",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUY3RxVENUYjd2cUVwUWNJVlF1SGJXN2NOdjdyRTUtSjI1QWhwaXJuR0xwOFhfa3Zha08teEV6WU96MDVTYTktdzdQNkZCOHdtajRWOXhyY3JaM3NwMkEtaFpsYWpRUWZi?oc=5",
-      "source": "Báo Văn Hóa",
-      "published_at": "2026-12-20T23:50:45+00:00",
+      "title": "Lý Hải và Minh Hà chọn chia tay sau 10 năm để hạnh phúc - Tạp chí Saostar",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUk54QUhWaGZXeDJla2pvRmtzQVhaOF9ZOTNKWXlqNTZVYUlsLWc5WmVLUTRZNXNFTEQ3aUdHX1V6SC1kWm5yV0pRY2FQd0JrUkEwN1hLLV82YmZ0ZHU3Nl9rWWtlZGdDcEdjRENjdW9oZG96Y3dRM0JhNHVyMFlMWmJfanhGZWFNWkoyWkJzTmQ4dmNEdGZpbFB0RGNIdkJUQ1FpOUhIWHZ6YTJ1OEdQTw?oc=5",
+      "source": "Tạp chí Saostar",
+      "published_at": "2026-12-20T19:20:00+00:00",
       "query": "phim mới ra mắt điện ảnh",
       "status": "needs_review"
     },
@@ -154,10 +122,10 @@
       "status": "needs_review"
     },
     {
-      "title": "Điện ảnh thời AI - Bài 3: Diễn viên có mất việc trước màn ảnh rộng? - Báo Tin tức và Dân tộc - TTXVN",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMy1rQVIwTGxRMGVxc2p5NlkyaVNjVEpaMWJHUElnX044SmdVSGY1UjhPT1Zqcld5LWN0a3Y0WUZtcEJNaWF0TDNseHhtOXZuWXZ3Z3kyajZWaV9SUXB4WHZZQkNNRlB5WGIzdldweS1uOFpmYTdmMk5MdmYzOHFpbUtSOXMtS3AtNnducUlERTMzdGtZc0dYWFNVQjNOZ1cxTGtr?oc=5",
-      "source": "Báo Tin tức và Dân tộc - TTXVN",
-      "published_at": "2026-12-20T05:55:20+00:00",
+      "title": "Dự án phim ngắn CJ nhìn lại hành trình ươm mầm tài năng điện ảnh Việt qua 7 mùa - Báo Dân trí",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOHBMMDdBSmdzVGt2LU5NdmVDVm44U0QyYmlDQjhiNjgtUWFXdmNSZDdCTFJkTG9TSFF2ak5oQU9WTmxoMktaYVlTTThEYmNmVllNTEVoUGFROWhYMy1JZkdzX090anZpRkVsd01iMW9ZY203TTBlOW1xeldFbW9pZTNzVUtuSjlEVkZBd1VrRmptWC1CdzF6bnpKU3BrUnRsRVZNczVuam04SzFxQnJqdTAwdXlRcWRwU3Bja2x4WnhtTGxZZmdtbkdTcEg?oc=5",
+      "source": "Báo Dân trí",
+      "published_at": "2026-12-20T04:30:00+00:00",
       "query": "phim mới ra mắt điện ảnh",
       "status": "needs_review"
     },
@@ -178,26 +146,10 @@
       "status": "needs_review"
     },
     {
-      "title": "Zendaya đụng độ Selena Gomez trong loạt phim hoạt hình chiếu rạp đầu 2027 - Harper's Bazaar Vietnam",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBOY2V6U2hGSDdmdkRFRzlYaEpzc1g3X2E5cDlpckV4eXFIYmZkbUxUQks3NHBVbGN1QXBDUDhoS3BMc0xacEg4ZDhGb1BoVzFNQXRUTEtYNHIzaHo3d2FUS2FDVEpsQllpaVNtRzNXU2hFVjhJTzZscUpNSQ?oc=5",
-      "source": "Harper's Bazaar Vietnam",
-      "published_at": "2026-12-19T06:02:30+00:00",
-      "query": "phim chiếu rạp Việt Nam",
-      "status": "needs_review"
-    },
-    {
-      "title": "Phim Việt 2026 thu 3.552 tỷ, Trấn Thành bị một cái tên mới vượt mặt - Báo VietNamNet",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQm9nZzZYNUJ3NTVGMHhjRi1fUkpjVTBaenJndjZESV9zTnpBZ2QzOVZWMTJsU25aN1VNOE5fbWthWTRPYkJIdER2T2hSWWpFbEYtQ2hMSVJ2UnRma2tmNmpYeWZPZjlnZDFhN1luOWR6TkZJYXJlNTNPekJ6MFpYNWMwVURXSjAtMXU0aFFrUDJqUW9ZTkJ1TUlrYktDY0lSdXF3?oc=5",
-      "source": "Báo VietNamNet",
-      "published_at": "2026-12-19T05:00:00+00:00",
-      "query": "phim chiếu rạp Việt Nam",
-      "status": "needs_review"
-    },
-    {
-      "title": "Sôi động phim chiếu rạp đầu năm 2027 - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51aXRtSnNRLTI0eDFob3JjQjV4YVU1MDlTQ3kyMUtiMXNZRkFwb3VDNUFQVEdLMTc5N2k3eDlOb2JkNkg3WXBnb0s0bkh2eHdtMEdNajY3elRZc09RSlAtZ2lUd2M3NHlqTDB3?oc=5",
-      "source": "Vietnam.vn",
-      "published_at": "2026-12-17T23:54:12+00:00",
+      "title": "Phim Việt 2026: Ra rạp ồ ạt nhưng thua lỗ - VnExpress",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObEZlYUpxclc1UlJsRzNEcmxnOGU2VVNvWXhnREhqWWVyYm41eGFmcG50ZmU4MWJKN3ptSVZodVYzWjNTcHJaVC0tbWVBMUtjcDdWYjZlM3pZQ0VDb3ZYaHNiRC1Xd2ZNVUpnbGxiM0VkeGF5dFJLRFJIMDc5SGNlOA?oc=5",
+      "source": "VnExpress",
+      "published_at": "2026-12-18T17:00:00+00:00",
       "query": "phim chiếu rạp Việt Nam",
       "status": "needs_review"
     },
@@ -210,11 +162,43 @@
       "status": "needs_review"
     },
     {
+      "title": "NSƯT Hoàng Hải hé lộ lý do 'Nam tiến' đóng phim - Báo Thanh Niên",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVU1wVktCOEZ0VGN4ZkRUOVVlSTNyR2ZLRmxFcTdpeXQzMHVrc25OQ3Q1ck1aM0wwS3ZkOXZ5ZkJQY0o3RjdLQ1ZiNV9KUThlTXMwcWN2dDFCejVqbnhMMEhUbjd5NS1hSFlUSE5ZaXQ4SHdqeEVTUi1XSV9pX19Wd2paa0ZURGR4OU9KcUk5Y2k3clk?oc=5",
+      "source": "Báo Thanh Niên",
+      "published_at": "2026-12-12T09:45:00+00:00",
+      "query": "phim mới ra mắt điện ảnh",
+      "status": "needs_review"
+    },
+    {
       "title": "50 phim Việt chen chân ra rạp, 29 phim ngã ngựa và lỗ nặng - Báo Tiền Phong",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcGxvVDFjaFBRbnUxanNkbVQzMHNBamE2bWpsUTREZFplWW9JeGQ2OUQ3SlU3SkVzb3h0VDRfS2ttSW9iZkNCUVZ3NURteFM3YURzdGpuRWhqb0xiV01jdlVSaXh2aGhVa2xEQjROT3AyNEhlQTBSTHo4eXVjWlpqdnJVTkxUNjN2cmVzRzNGSEYwYThGdXZnMDBR?oc=5",
       "source": "Báo Tiền Phong",
       "published_at": "2026-12-09T08:00:00+00:00",
       "query": "phim chiếu rạp Việt Nam",
+      "status": "needs_review"
+    },
+    {
+      "title": "Tổng hợp 25 bộ phim hay của năm 2026 - ELLE",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IbUN3ZHFjUkJ5b3hkY3lKR3JtQkszcXFGUmp1eTJBQ3NNQzJrenhvdGtJdHN1VGdKOUVyZFgwNmZfMzZZUUhFVi03WDJxaDVKQUdfVEswRWJBTXYxQmxxNTkyei1yQ2xSMnhyVndQSnB5R2RCczBqRHlHTFBCLVU?oc=5",
+      "source": "ELLE",
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "query": "phim mới ra mắt điện ảnh",
+      "status": "needs_review"
+    },
+    {
+      "title": "Phim Việt 'cạnh tranh khốc liệt' cuối năm - VnExpress",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12d3Q4VFBaZ21DUXNzeVkxdHlMZzNJUUZaY3I1X2VDODVuaExyV1p5RlZXZ1JtOFBzWXBFOUNvNWlWSHJQNC1mVHJvWTFLZ0l1aUdsYzJhNjdCUndpaTVlaFBjSWt0STNjcTBWMFN2RFRGb3ZtWVc1VnN3S2Q1WTA?oc=5",
+      "source": "VnExpress",
+      "published_at": "2026-12-05T08:00:00+00:00",
+      "query": "phim mới ra mắt điện ảnh",
+      "status": "needs_review"
+    },
+    {
+      "title": "Đạo diễn Hàm Trần: Điện ảnh Việt cần hướng đến nâng chuẩn sản xuất - VTV.vn",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVHRWbmZlOUtNeF9aWjl2d3JFN0FZUnBsbi02YXhNMFdpOHdPdE9XcUE3TWRvRHVQQTJVV1BYNk5xV2hLakwwcjFsWmxUS2ZLT2hqeFluRl9KcFlIVHk5bHJkUUwtMlNqTlJ0ZUZkT0ZfZllMOS13U3hzOTNiblR1S2J5Y2c0a1Q4TFZJaWNQMktKUkdzSkFNWmllQ2JqSWxnUGJaVnBR?oc=5",
+      "source": "VTV.vn",
+      "published_at": "2026-12-04T08:00:00+00:00",
+      "query": "phim mới ra mắt điện ảnh",
       "status": "needs_review"
     },
     {
@@ -226,11 +210,19 @@
       "status": "needs_review"
     },
     {
-      "title": "Phim chiếu rạp tháng 12/2026 có gì mà người mê phim phải đau đầu chọn vé? - ELLE",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWlNEdEdsQzQtLXAxX1EtbXFYUm9TbEppUTZ4YlZGLUhBR1BJY2M1ZklYQVBSYnpqMDUtektsUlRMaTI3c0RfUFlaai1HYkdLemplaHVSWEtlcGpFY3hzTlpjV1YzQTdJenIzMDFZN0xsQk55NExoWWVhZmpzSnlsaHE4UzFwNnRMZlkycVo0Mnp4QWJNZUQtYXdVV29Fa3dLMG1sbDR2dWd1QWdUcFNN?oc=5",
-      "source": "ELLE",
-      "published_at": "2026-12-01T08:00:00+00:00",
-      "query": "phim chiếu rạp Việt Nam",
+      "title": "Liên hoan Phim quốc tế Hà Nội 2026: Đưa điện ảnh trở thành ngành công nghiệp văn hóa mũi nhọn - Báo Tin tức và Dân tộc - TTXVN",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa1FUOEJmeU51Y243ek05TFpaUjNLVldCUmtsM3F5dTJnSXdhbVJhYUJQMzNxVlVFOUdycmJSTlFidEloaGVpQ3dIZ3ZzeVMxZFc4c1Q2c0tsTDZjZURTQnZvM05UQ0hab0gxTUJWSFV3SHc3aGJEOUVNU05pNXlxNlNZblFpQWZleWp5R2NEd25xSGR6ZzhTaE52OA?oc=5",
+      "source": "Báo Tin tức và Dân tộc - TTXVN",
+      "published_at": "2026-11-28T08:00:00+00:00",
+      "query": "phim mới ra mắt điện ảnh",
+      "status": "needs_review"
+    },
+    {
+      "title": "Trấn Thành vắng mặt tại buổi ra mắt bản điện ảnh Running Man vì đi 'xuất khẩu lao động' - Báo Tuổi Trẻ",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZWVTRUlxNUVNR2VQTXdycjN2Z2U1VDJXTXUzbWRJdE4wMDNJa3RhUDE4cXoxSThDbl91akQyVlRzcUV4dVhlbDBBd2RRX1ZicmhOQXJQSkdSSzhYZ3lCVWRXSTBocFB1S0w1b2hDZHdobDg2SnN0ODA0RlViaW9mX2dJaHBvX3hlclR2YV9QYWk1a2xabDFFUWVJeGQ0RTB1a09md05DdGxicTRGOFFsNHQ2Ulp0Sjd0eWZ4SGNuZ2VKRWU1UFE?oc=5",
+      "source": "Báo Tuổi Trẻ",
+      "published_at": "2026-11-27T08:00:00+00:00",
+      "query": "phim mới ra mắt điện ảnh",
       "status": "needs_review"
     },
     {
