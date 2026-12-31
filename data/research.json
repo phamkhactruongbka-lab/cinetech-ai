@@ -1,12 +1,44 @@
 {
-  "updated_at": "2026-12-30T18:10:26.673550+00:00",
+  "updated_at": "2026-12-31T03:14:01.153114+00:00",
   "items": [
     {
-      "title": "Người giải cứu Steven Nguyễn - Kenh14",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tYVp1ZTJHNWNsMF8tZWhUNjNqNVFvUFpORVc5cnF2bjRja0VjMU9IUWxTZ2NqdkNTdFdJLVNBSG1JcmJpTmZDemJkTGZyM29VNmNsdnJQUFpLRWFtMlAwczlKcWlKWGlpZlJuUkVxT1RrS0ZJNWthaw?oc=5",
+      "title": "Nữ NSƯT nổi tiếng cả nước vì xấu xí, nhan sắc sau 17 năm không thể tin là một người - Kenh14",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRTlGSVE4ZUtpV1JsR19SQnFBV2pOajQ5T3hRdU5KcVVjdzE1Z1VDRGtGdzlmb0JnTkRTejFnc1VTQkxGbzZCbk1MXzBRUkVKT2xvNmwyeE41LUNfNWFYMHZrN2FMLVNtaU9tN2M2WUVTc0ZUVHBnWjBLN2FHa3F1aFFhdDNiUE5GWkloYTY1QXlsOTE5VnZWREVGNlozNjBKT2ktWXpNcmlwWWVDeE5Yc19qU1NXV2t3UG5Wd2NreTI?oc=5",
       "source": "Kenh14",
-      "published_at": "2026-12-30T13:18:00+00:00",
+      "published_at": "2026-12-31T03:03:00+00:00",
       "query": "phim mới ra mắt điện ảnh",
+      "status": "needs_review"
+    },
+    {
+      "title": "Chân dung Á hậu Lâm Bích Tuyền đóng phim cùng Trần Bảo Sơn - 2SAO",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVnV3TWdNbWxsLW9HZ0hnLUszdElXalN4SDZvN2xMRjlWVWIwZ3k2eUVNdWxweGJUWjdtZ0NTVWhJNENQS25WTHo5WjRQYTVGZmpuZWE3UGdaSkNTbnY5eU5YQVZpNU5FT0JhWnl4UF8xX3p1Q3YxZGVFNEN4V2d4V0tPOGdEaEtRcEM0ZkY1ZkM?oc=5",
+      "source": "2SAO",
+      "published_at": "2026-12-31T01:09:00+00:00",
+      "query": "phim mới ra mắt điện ảnh",
+      "status": "needs_review"
+    },
+    {
+      "title": "Phim Việt lọt Top 30 doanh thu cao nhất thế giới, chưa chiếu đã thu - Kenh14",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTmNMelFLWmNrSl9fajZ6elRQYko1NWxiMk1oQkdLNTR0Tzc0aS1xWi1oY25WNWNQSXVfM0doOTF6Qk4wMHA1dVEwVUt3SEZuMFNwZldKa0tIMjdHZC1kTzdhdDhrVlUxUTRJclFJQWxPRnhoa2IybjVrZUdRbWt2V0lDZkZWOXQ4YldpM0xSdG5vc1BfUmNlWmgtamhfZXJ3SDAyR1dORlZLX1gyRVVVM1kwUk9oWWFTYlgyNEFVNFhkeTFBTGRUWDBWQzJwYnlQdy1wUTE1THN4N2RFRGpiMXNNSEcxaDU4Yk9Pcw?oc=5",
+      "source": "Kenh14",
+      "published_at": "2026-12-31T01:06:00+00:00",
+      "query": "phim chiếu rạp Việt Nam",
+      "status": "needs_review"
+    },
+    {
+      "title": "Trấn Thành kín tiếng bất thường - Tạp chí Saostar",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSzQ5am04WTNiNy01WDB5V2R3d3VMNmxNRmxwdnpiVDA5VXBwbnEtNDFTSUVoVWhzekdMRGs5YmZ2WURzTmt5aXliVDc2MEtwdElIamJBa0hqbW41SHFSRnR1MjZkVW84bEh6UGpoWUI2V3dsREJuS194Qm02Mnp4cGd6aGU2QkZ0Z1lEZ1ZKU2o?oc=5",
+      "source": "Tạp chí Saostar",
+      "published_at": "2026-12-31T01:03:00+00:00",
+      "query": "phim mới ra mắt điện ảnh",
+      "status": "needs_review"
+    },
+    {
+      "title": "Phim chiếu rạp Tết Dương lịch 2027: Phim Việt đối đầu loạt bom tấn ngoại - Tin tức 24h",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdWtJMjlqNWJ0T2pWRWt3VUdwUzJteW5uWmJvWkRmUV96WVVORDRnU2d5dktpdlQ4N1pjR29NQzdjbEdROW9aLXlFbC1kMllGVENCa3VQeDVlaHBvTWdqTUx6VU9BZ0dEcFE3Wm10bnlpRGN4Uk5jemNwdnhlMTZoeXQ1OFFTRG1JX1pKZDdyZzlIVHpuX21QMUJyY1VSN0pOc08wdHRlWW8zbkxyNC1hUWJ2TTFvbkh4SjVXQ19B?oc=5",
+      "source": "Tin tức 24h",
+      "published_at": "2026-12-30T23:00:00+00:00",
+      "query": "phim chiếu rạp Việt Nam",
       "status": "needs_review"
     },
     {
@@ -58,35 +90,11 @@
       "status": "needs_review"
     },
     {
-      "title": "Phim chiếu rạp Tết Dương lịch 2027: Phim Việt đối đầu loạt bom tấn ngoại - Báo Dân Việt",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTDlYcVROYlBENEgxWlI2RndraVJtS0VTMWZJN0JEWi1NT2pXUVhZMWJBaHN6THJrSS1CbllzX0ZBcnB3UF92SHBDaUd0ZEQ1dDU1YTd1Y1BacVNWR1J2QzVUWm9rd1lCR1A1WVVYY1phS3BsSnFJeW1ENE5Hc1NJZE42OGFRdU5icVRKbS1ncWZGNkkzeXlWelhXNTIxc0ZyNGs5MWJxbw?oc=5",
-      "source": "Báo Dân Việt",
-      "published_at": "2026-12-30T06:30:00+00:00",
-      "query": "phim chiếu rạp Việt Nam",
-      "status": "needs_review"
-    },
-    {
       "title": "'Harry Potter' bản mới: Cậu bé cô độc - VnExpress",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81UWIwU0RVX21PdmgxUl9oX2tta01WMk5UeVRScFZHRkpDUnppU24wU3NWMkswTHB0YVd2NXVibEtUaUpXc2pkM2lOM1FQZXhQbnB4Z3ExN21idDhGT0pYaU5QeXN1MHpJQ1EyWGowUFdDWjBEMUhaYg?oc=5",
       "source": "VnExpress",
       "published_at": "2026-12-30T04:30:37+00:00",
       "query": "phim mới ra mắt điện ảnh",
-      "status": "needs_review"
-    },
-    {
-      "title": "Trần Bảo Sơn dành 16 tháng hậu kỳ phim, Lâm Bích Tuyền áp lực khi đóng cảnh nóng - Yeah1 News",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYnJndU4yaThIOHIzR0xlSkxBNE9xcEgxcmN3SUdMWTRRaURvMk40eGlxeHFnZktCc3BINEdkcW5wWk1nQl8yaDN2U1pMOVYyNVNuZVd3UHlTbDIyY3NHMUlLcnIxWU9yNG1OTHJDenRRM0pldFUxRVJRejMzb0tJeExHUjlTZjhJNHNYNjhZcWdVVFlYeG4wRjI4LVZ6UkpFOENodXd6N2pTSFdFc3RtTV9rcmcyTE1xZVE?oc=5",
-      "source": "Yeah1 News",
-      "published_at": "2026-12-30T03:55:23+00:00",
-      "query": "phim mới ra mắt điện ảnh",
-      "status": "needs_review"
-    },
-    {
-      "title": "Phòng vé phim Việt 2026: Ấn tượng phim đầu tay chiếm hơn 1/3 doanh thu - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb3I1bnhxdnR6eUJpTndXOVFMc18yQkdQSW1RNUFlRFF6WkVVTlIwaXA5aFItdTI0enFOQXhUWTgxeU0tRTFFNHVsTzFVVVRVeEJUZVJvakw2cXU5SllGMEFiRXJBTmo4NElTUDY1ZzBiU1R3b0RGNEtFUWlPWWRpbDNhNmR3THNLeW1vV2haWGUzaVh2Sk00?oc=5",
-      "source": "Vietnam.vn",
-      "published_at": "2026-12-30T03:50:06+00:00",
-      "query": "phim chiếu rạp Việt Nam",
       "status": "needs_review"
     },
     {
